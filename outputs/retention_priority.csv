@@ -1,0 +1,1001 @@
+Customer ID,segment,p_alive,run_rate_6m,at_risk,action
+16754,Champions,0.0,15575.89,15572.69,win-back
+13093,Champions,0.0,13266.45,13266.34,win-back
+17850,Champions,0.0,12567.6,12565.09,win-back
+13902,Loyal,0.03,7677.72,7454.86,win-back
+12482,Champions,0.01,6135.55,6092.75,win-back
+15808,Champions,0.01,4225.11,4169.12,win-back
+17448,Champions,0.0,2862.0,2861.99,win-back
+15749,Loyal,0.79,11870.69,2515.88,nudge
+14134,Champions,0.11,2792.28,2479.72,win-back
+18073,Champions,0.33,3573.37,2403.48,urgent retention
+14160,Lost,0.0,2207.92,2203.94,win-back
+13715,Champions,0.06,2325.67,2175.54,win-back
+13206,Champions,0.04,2052.75,1965.42,win-back
+17509,Champions,0.86,12340.79,1719.8,reminder
+16919,Champions,0.15,1855.92,1569.61,win-back
+14091,Lost,0.39,2498.57,1524.13,urgent retention
+12835,Champions,0.0,1484.93,1484.93,win-back
+18231,Champions,0.2,1788.41,1422.4,urgent retention
+18139,Loyal,0.92,17066.21,1384.48,reminder
+13935,Lost,0.2,1716.87,1365.09,urgent retention
+17230,Champions,0.42,2293.0,1326.58,urgent retention
+14025,Loyal,0.01,1245.88,1238.31,win-back
+15235,Champions,0.07,1307.77,1217.62,win-back
+14249,Champions,0.17,1455.5,1203.06,win-back
+13564,Champions,0.68,3733.53,1190.31,nudge
+14648,Champions,0.01,1099.0,1084.33,win-back
+16745,Champions,0.74,4211.41,1083.71,nudge
+13802,Champions,0.85,7057.42,1058.8,reminder
+16125,Champions,0.03,1083.45,1046.95,win-back
+15633,Champions,0.0,1040.65,1040.24,win-back
+18260,Champions,0.58,2461.17,1025.01,nudge
+15768,Champions,0.74,3806.02,1007.78,nudge
+17504,Champions,0.61,2527.1,994.21,nudge
+13446,Loyal,0.01,997.33,987.53,win-back
+13542,Champions,0.0,985.06,980.23,win-back
+12980,Champions,0.75,3950.36,974.5,nudge
+16812,Loyal,0.09,1061.97,961.83,win-back
+14685,Lost,0.11,1069.05,946.35,win-back
+12536,Loyal,0.89,8350.53,913.95,reminder
+16553,Champions,0.8,4533.82,909.74,nudge
+17307,Loyal,0.05,897.29,854.45,win-back
+12967,Loyal,0.29,1181.32,839.55,urgent retention
+13963,Champions,0.01,842.45,837.12,win-back
+15332,Loyal,0.52,1745.34,831.19,nudge
+15538,Lost,0.03,838.02,809.39,win-back
+16858,Loyal,0.22,1032.72,801.94,urgent retention
+14364,Loyal,0.75,3224.05,795.45,nudge
+13031,Loyal,0.28,1087.71,786.99,urgent retention
+17732,Loyal,0.04,805.71,769.6,win-back
+16499,Loyal,0.1,841.14,760.91,win-back
+13214,Loyal,0.19,924.7,750.24,win-back
+17241,Loyal,0.04,756.5,724.6,win-back
+17308,Loyal,0.6,1826.66,723.86,nudge
+14590,Champions,0.0,717.76,717.64,win-back
+16065,Loyal,0.08,780.67,717.09,win-back
+13615,Loyal,0.58,1671.82,703.73,nudge
+16029,Champions,0.97,22457.05,694.59,reminder
+16351,Champions,0.16,816.44,688.56,win-back
+13044,Champions,0.46,1259.65,684.21,urgent retention
+16032,Loyal,0.01,687.81,678.06,win-back
+16010,Loyal,0.1,753.78,677.1,win-back
+12469,Lost,0.36,1048.34,675.36,urgent retention
+17406,Champions,0.3,967.18,673.42,urgent retention
+16335,Lost,0.03,678.85,656.06,win-back
+14096,Champions,0.99,96297.83,646.18,reminder
+16467,Loyal,0.09,710.75,643.79,win-back
+13734,Lost,0.39,1047.34,633.68,urgent retention
+17444,Loyal,0.75,2541.89,630.8,nudge
+16546,Loyal,0.66,1830.43,622.39,nudge
+13554,Loyal,0.03,634.94,616.11,win-back
+15649,Loyal,0.23,785.13,607.92,urgent retention
+12872,Champions,0.25,814.75,607.04,urgent retention
+15823,Lost,0.21,751.99,596.39,urgent retention
+13952,Champions,0.82,3237.53,589.69,reminder
+17032,Lost,0.2,721.54,579.82,win-back
+18258,Loyal,0.11,652.97,578.64,win-back
+15015,Loyal,0.0,571.91,570.21,win-back
+18051,Lost,0.0,570.55,569.45,win-back
+16240,Loyal,0.92,7510.75,567.28,reminder
+12754,Loyal,0.68,1752.24,563.31,nudge
+15222,Loyal,0.36,864.54,554.31,urgent retention
+15379,Loyal,0.75,2198.95,540.59,nudge
+15934,Lost,0.42,934.48,538.96,urgent retention
+12357,Loyal,0.94,8224.46,522.61,reminder
+15476,Loyal,0.43,902.7,518.23,urgent retention
+14164,Loyal,0.85,3317.93,511.68,reminder
+17113,Lost,0.08,549.3,507.6,win-back
+18026,Lost,0.33,751.59,504.01,urgent retention
+12806,Lost,0.39,802.64,491.23,urgent retention
+16197,Loyal,0.04,510.45,489.15,win-back
+15939,Champions,0.89,4419.71,484.36,reminder
+16290,Lost,0.24,634.09,478.75,urgent retention
+14634,Lost,0.29,666.99,476.46,urgent retention
+18214,Lost,0.03,489.21,473.02,win-back
+16067,Lost,0.4,786.22,470.79,urgent retention
+16698,Loyal,0.67,1445.19,470.02,nudge
+14439,Loyal,0.81,2515.39,467.49,reminder
+16636,Loyal,0.57,1077.05,467.08,nudge
+16736,Lost,0.35,722.18,466.39,urgent retention
+16631,Loyal,0.11,524.83,465.74,win-back
+12932,Lost,0.01,466.02,460.78,win-back
+15629,Lost,0.42,770.84,450.57,urgent retention
+14399,Loyal,0.22,568.33,442.76,urgent retention
+15013,Loyal,0.0,435.42,433.68,win-back
+14828,Champions,0.82,2450.87,432.23,reminder
+14492,Loyal,0.1,465.44,418.18,win-back
+12415,Champions,0.99,49719.75,415.07,reminder
+13868,Loyal,0.94,6491.5,409.62,reminder
+13407,Lost,0.3,584.68,409.14,urgent retention
+12986,Loyal,0.23,532.31,407.42,urgent retention
+15369,Loyal,0.06,428.93,404.47,win-back
+17317,Loyal,0.92,5132.17,403.99,reminder
+15817,Lost,0.57,932.32,403.2,nudge
+16749,Lost,0.62,1050.96,396.25,nudge
+13152,Loyal,0.29,557.7,394.45,urgent retention
+17145,Lost,0.53,838.42,394.34,nudge
+17450,Champions,1.0,97068.94,380.87,reminder
+12906,Loyal,0.94,5936.95,380.21,reminder
+17061,Champions,0.91,4035.57,378.27,reminder
+13440,Loyal,0.23,492.58,377.51,urgent retention
+15508,Loyal,0.53,778.93,367.5,nudge
+15377,Lost,0.3,520.32,364.81,urgent retention
+15032,Champions,0.86,2639.58,359.38,reminder
+15141,Lost,0.12,406.17,356.41,win-back
+12432,Loyal,0.92,4638.11,355.29,reminder
+13920,Lost,0.38,564.92,350.82,urgent retention
+15911,Lost,0.0,350.82,349.76,win-back
+13027,Champions,0.92,4535.63,349.76,reminder
+15347,Loyal,0.26,474.17,349.29,urgent retention
+14081,Champions,0.71,1191.76,339.73,nudge
+12868,Loyal,0.65,954.1,337.48,nudge
+13693,Loyal,0.31,487.08,333.67,urgent retention
+17656,Loyal,0.86,2394.28,333.55,reminder
+15972,Lost,0.38,539.65,332.47,urgent retention
+12549,Lost,0.2,412.39,329.78,urgent retention
+17021,Lost,0.11,367.31,328.56,win-back
+12765,Lost,0.12,371.02,327.14,win-back
+14245,Loyal,0.72,1167.22,322.04,nudge
+15581,Champions,0.76,1362.39,320.63,nudge
+17465,Loyal,0.49,629.97,318.86,urgent retention
+17085,Champions,0.84,1925.79,304.79,reminder
+15173,Loyal,0.27,415.02,303.45,urgent retention
+15390,Lost,0.45,544.37,301.79,urgent retention
+16088,Lost,0.33,445.09,297.17,urgent retention
+16041,Loyal,0.93,4109.58,296.97,reminder
+16314,Lost,0.49,578.23,294.87,urgent retention
+15107,Loyal,0.04,305.38,294.62,win-back
+13506,Loyal,0.44,520.57,293.71,urgent retention
+13958,Loyal,0.74,1123.13,290.94,nudge
+15813,Loyal,0.71,998.39,289.63,nudge
+17814,Lost,0.59,697.9,288.64,nudge
+17062,Loyal,0.22,369.27,287.21,urgent retention
+16336,Loyal,0.72,1020.19,286.32,nudge
+15638,Loyal,0.55,641.16,286.16,nudge
+17997,Loyal,0.83,1677.23,285.97,reminder
+14490,Lost,0.48,544.5,285.68,urgent retention
+15614,Loyal,0.68,879.59,284.56,nudge
+15427,Loyal,0.9,2908.76,283.49,reminder
+12755,Loyal,0.59,689.74,281.09,nudge
+16296,Lost,0.11,316.24,280.97,win-back
+16160,New,0.86,2052.55,277.12,reminder
+15876,Lost,0.53,591.95,275.74,nudge
+16004,Lost,0.52,575.09,274.05,nudge
+14532,Champions,0.73,1004.93,272.49,nudge
+17610,Lost,0.23,352.09,272.32,urgent retention
+16725,Loyal,0.36,422.68,271.51,urgent retention
+12822,New,0.85,1868.59,271.01,reminder
+15248,Lost,0.58,639.14,270.17,nudge
+15151,Lost,0.64,749.84,269.46,nudge
+13874,Loyal,0.5,540.9,269.02,nudge
+12830,Loyal,0.96,7221.97,267.22,reminder
+16180,Champions,0.95,5541.5,264.87,reminder
+15113,Loyal,0.96,6790.34,264.75,reminder
+13478,Lost,0.53,559.01,264.14,nudge
+14261,Loyal,0.89,2365.68,260.32,reminder
+15531,Loyal,0.94,4010.53,260.26,reminder
+13659,Champions,0.8,1304.96,259.85,reminder
+15751,Loyal,0.21,329.26,258.51,urgent retention
+17525,Lost,0.48,496.79,258.2,urgent retention
+14465,Champions,0.75,1024.87,258.06,nudge
+16926,Loyal,0.36,403.11,257.62,urgent retention
+14856,Loyal,0.9,2624.08,257.19,reminder
+17756,Lost,0.24,338.48,257.13,urgent retention
+17622,Lost,0.26,344.32,255.97,urgent retention
+14496,Loyal,0.62,676.94,254.78,nudge
+13665,Lost,0.59,621.5,252.91,nudge
+14065,Lost,0.33,377.62,252.55,urgent retention
+18143,New,0.81,1298.08,252.52,reminder
+16223,Lost,0.5,503.62,252.12,urgent retention
+17770,Loyal,0.66,741.91,251.34,nudge
+15661,Loyal,0.35,384.98,250.95,urgent retention
+17138,Loyal,0.79,1201.13,250.77,nudge
+16176,Lost,0.57,579.71,249.51,nudge
+17508,Loyal,0.78,1136.7,248.91,nudge
+14186,Lost,0.44,440.63,248.51,urgent retention
+14356,New,0.82,1356.11,247.72,reminder
+16435,Lost,0.31,357.12,247.29,urgent retention
+13261,New,0.59,606.21,247.06,nudge
+16331,Loyal,0.58,580.84,245.11,nudge
+16729,Champions,0.95,5347.01,245.01,reminder
+13443,Lost,0.27,335.38,244.55,urgent retention
+13224,Loyal,0.91,2606.66,244.1,reminder
+17363,Lost,0.42,419.02,243.72,urgent retention
+16129,Lost,0.52,503.9,241.37,nudge
+14016,Champions,0.92,2948.84,240.95,reminder
+15700,New,0.66,702.41,240.7,nudge
+16894,Lost,0.44,432.79,240.7,urgent retention
+13201,Lost,0.32,351.48,240.2,urgent retention
+15505,Loyal,0.94,4128.88,238.43,reminder
+14933,Lost,0.35,364.76,237.33,urgent retention
+15580,Loyal,0.29,332.17,236.99,urgent retention
+15607,Loyal,0.43,412.68,236.94,urgent retention
+16202,Loyal,0.61,612.58,236.15,nudge
+14305,Loyal,0.9,2445.1,235.95,reminder
+14831,Lost,0.42,403.24,235.6,urgent retention
+14250,Loyal,0.94,3871.57,235.13,reminder
+17132,Lost,0.49,457.84,233.29,urgent retention
+12629,Lost,0.55,518.38,232.83,nudge
+15653,New,0.83,1396.27,232.71,reminder
+14671,Lost,0.36,363.25,232.55,urgent retention
+14971,Loyal,0.9,2232.56,232.31,reminder
+17366,Lost,0.46,431.65,232.27,urgent retention
+13631,Champions,0.89,2071.1,230.96,reminder
+13475,Loyal,0.74,879.25,230.64,nudge
+14360,Loyal,0.94,4123.4,229.19,reminder
+12397,Loyal,0.92,3002.42,229.12,reminder
+13783,Lost,0.46,419.32,228.47,urgent retention
+17829,Loyal,0.83,1307.66,227.06,reminder
+18121,New,0.71,776.32,225.8,nudge
+13648,Loyal,0.46,416.86,225.08,urgent retention
+15491,Loyal,0.91,2406.92,224.84,reminder
+13371,Lost,0.66,657.72,224.46,nudge
+17312,New,0.7,741.55,224.28,nudge
+15946,Lost,0.67,666.14,222.53,nudge
+12762,Loyal,0.94,3461.79,222.2,reminder
+12605,Lost,0.5,446.49,221.84,nudge
+15003,Lost,0.19,274.24,221.28,win-back
+17028,Lost,0.45,404.54,220.63,urgent retention
+17646,Champions,0.77,972.75,219.77,nudge
+13543,Lost,0.43,383.48,219.26,urgent retention
+14734,Lost,0.37,347.23,218.11,urgent retention
+14937,Loyal,0.9,2277.13,217.64,reminder
+16997,New,0.45,395.28,216.23,urgent retention
+16228,Lost,0.46,403.08,215.96,urgent retention
+18239,Loyal,0.71,742.52,215.3,nudge
+14615,Lost,0.32,311.99,212.83,urgent retention
+14125,Loyal,0.96,5531.95,212.19,reminder
+13996,Lost,0.45,387.9,211.62,urgent retention
+12546,New,0.9,2036.38,211.34,reminder
+17714,Loyal,0.57,491.06,211.27,nudge
+16072,Loyal,0.85,1393.36,211.13,reminder
+13791,New,0.82,1141.22,209.72,reminder
+13059,Loyal,0.69,669.58,209.49,nudge
+13202,Loyal,0.47,393.91,209.4,urgent retention
+13042,Lost,0.43,363.71,208.84,urgent retention
+17332,Lost,0.11,233.85,208.72,win-back
+12685,Loyal,0.96,5067.09,206.92,reminder
+16264,Lost,0.39,337.91,206.88,urgent retention
+14740,Champions,0.82,1142.03,206.57,reminder
+13641,Lost,0.1,229.83,206.03,win-back
+12409,Champions,0.97,7478.86,205.77,reminder
+13065,Loyal,0.41,351.31,205.72,urgent retention
+12377,Loyal,0.8,1014.83,205.3,nudge
+14746,Lost,0.2,256.76,205.16,urgent retention
+14567,Loyal,0.9,2145.97,205.1,reminder
+13393,Lost,0.26,276.46,204.85,urgent retention
+16199,Loyal,0.25,273.41,204.73,urgent retention
+12975,Loyal,0.59,497.82,204.52,nudge
+14176,Loyal,0.44,361.95,203.94,urgent retention
+12438,Loyal,0.94,3224.53,203.42,reminder
+14170,Lost,0.25,264.16,199.39,urgent retention
+17167,Lost,0.44,356.59,198.77,urgent retention
+15789,Loyal,0.65,567.51,198.45,nudge
+17822,Loyal,0.72,706.81,197.13,nudge
+14088,Champions,0.99,27124.0,196.95,reminder
+13039,Lost,0.23,256.18,196.86,urgent retention
+12753,Champions,0.98,10628.16,196.42,reminder
+12855,Lost,0.3,278.98,196.23,urgent retention
+12591,Loyal,0.61,500.09,195.73,nudge
+12882,Loyal,0.93,2974.85,195.61,reminder
+12940,New,0.89,1753.63,195.41,reminder
+13857,Loyal,0.39,319.56,194.96,urgent retention
+13786,Loyal,0.69,622.96,194.29,nudge
+15160,Lost,0.25,256.14,192.43,urgent retention
+17876,Loyal,0.79,928.29,191.99,nudge
+17851,Loyal,0.51,385.98,191.0,nudge
+13559,Lost,0.43,333.65,190.24,urgent retention
+12878,New,0.67,579.02,189.94,nudge
+15600,Lost,0.48,363.75,189.2,urgent retention
+18228,New,0.88,1564.04,188.93,reminder
+13707,Loyal,0.84,1149.16,188.59,reminder
+17477,Lost,0.38,305.19,188.34,urgent retention
+15586,Lost,0.36,295.06,188.2,urgent retention
+17726,Loyal,0.36,292.36,187.61,urgent retention
+14275,Loyal,0.48,358.58,187.41,urgent retention
+15444,Loyal,0.93,2869.46,186.66,reminder
+15771,Lost,0.3,265.8,186.45,urgent retention
+17391,New,0.67,567.75,186.37,nudge
+16510,Loyal,0.6,470.74,186.27,nudge
+13730,New,0.78,855.44,185.52,nudge
+15398,Loyal,0.93,2723.91,185.38,reminder
+12982,Loyal,0.76,773.71,184.85,nudge
+17788,New,0.88,1578.84,184.56,reminder
+13386,Lost,0.47,349.86,184.51,urgent retention
+12761,Lost,0.37,291.04,183.76,urgent retention
+12885,Loyal,0.89,1723.28,183.07,reminder
+14455,Lost,0.16,217.06,182.25,win-back
+16993,Lost,0.66,536.34,181.51,nudge
+16398,Loyal,0.85,1179.84,181.4,reminder
+16975,Lost,0.45,327.02,181.23,urgent retention
+17713,Lost,0.55,400.09,180.52,nudge
+16718,Loyal,0.76,750.49,179.65,nudge
+16644,New,0.75,719.73,179.43,nudge
+13492,Loyal,0.83,1085.89,179.25,reminder
+12845,New,0.2,223.44,178.22,urgent retention
+16883,Champions,0.68,556.75,178.17,nudge
+12585,Loyal,0.81,921.16,177.76,reminder
+14469,Loyal,0.68,564.22,177.76,nudge
+12734,Lost,0.37,281.81,177.7,urgent retention
+13074,Lost,0.49,344.95,177.42,urgent retention
+14225,Lost,0.66,528.27,177.36,nudge
+18095,Loyal,0.75,703.62,177.17,nudge
+15763,New,0.92,2132.3,177.12,reminder
+16588,Loyal,0.59,434.0,176.39,nudge
+17204,Champions,0.9,1760.98,176.19,reminder
+12383,Loyal,0.79,840.82,175.75,nudge
+14154,Loyal,0.89,1649.26,175.44,reminder
+13321,New,0.85,1153.63,174.92,reminder
+17539,Lost,0.31,251.4,174.28,urgent retention
+12978,Loyal,0.72,626.59,173.99,nudge
+12439,Lost,0.37,274.92,172.48,urgent retention
+12711,Lost,0.47,328.38,172.48,urgent retention
+15088,Loyal,0.93,2318.55,171.94,reminder
+14770,Loyal,0.83,1017.42,171.92,reminder
+13459,Lost,0.45,311.37,171.81,urgent retention
+14156,Champions,1.0,72871.23,171.21,reminder
+14370,Lost,0.42,295.65,171.02,urgent retention
+15762,New,0.86,1186.96,171.01,reminder
+16692,Loyal,0.77,732.29,170.44,nudge
+13567,Lost,0.53,363.36,169.56,nudge
+17723,Loyal,0.9,1648.66,169.11,reminder
+16391,Lost,0.51,343.25,168.37,nudge
+13726,New,0.91,1975.78,167.98,reminder
+13293,Loyal,0.48,323.36,167.89,urgent retention
+12793,Lost,0.51,340.23,167.46,nudge
+12623,Loyal,0.81,871.84,167.3,reminder
+12794,New,0.9,1606.68,167.04,reminder
+12675,Lost,0.38,268.98,166.51,urgent retention
+18142,New,0.81,863.85,166.26,reminder
+15183,Lost,0.17,199.62,164.7,win-back
+12735,Lost,0.56,374.45,164.62,nudge
+13505,Loyal,0.94,2778.82,164.53,reminder
+12646,Loyal,0.94,2738.84,163.55,reminder
+16653,Loyal,0.93,2372.74,163.16,reminder
+18251,Champions,0.98,6707.16,163.14,reminder
+13785,Lost,0.25,215.82,162.73,urgent retention
+14316,Lost,0.59,393.69,162.69,nudge
+15977,New,0.93,2144.62,160.49,reminder
+15908,Lost,0.41,271.15,159.84,urgent retention
+15425,Loyal,0.7,535.78,159.7,nudge
+12813,Lost,0.63,428.27,159.5,nudge
+16747,New,0.91,1681.49,158.71,reminder
+18168,Champions,0.81,833.52,158.54,reminder
+15100,Loyal,0.65,456.87,158.21,nudge
+16465,Lost,0.47,299.37,158.18,urgent retention
+13987,Lost,0.49,312.26,157.74,urgent retention
+16102,Loyal,0.94,2633.68,157.23,reminder
+16087,Loyal,0.66,462.13,157.0,nudge
+15706,Loyal,0.9,1580.44,156.96,reminder
+13916,Lost,0.54,341.74,156.07,nudge
+14387,Loyal,0.95,2900.47,155.63,reminder
+18102,Champions,1.0,141435.84,155.1,reminder
+13041,Lost,0.38,248.29,154.61,urgent retention
+14179,New,0.89,1426.53,154.46,reminder
+15794,Lost,0.2,192.93,154.21,urgent retention
+16935,Lost,0.33,230.75,154.15,urgent retention
+12669,Loyal,0.85,1020.6,154.14,reminder
+15787,Loyal,0.92,1897.63,154.04,reminder
+17529,Lost,0.53,325.63,153.41,nudge
+12815,New,0.81,798.05,152.84,reminder
+13537,Lost,0.48,291.28,152.83,urgent retention
+14510,Lost,0.62,404.85,152.79,nudge
+13885,New,0.67,463.72,152.71,nudge
+15798,Lost,0.63,412.59,152.59,nudge
+17969,Champions,0.73,558.12,152.19,nudge
+14693,Loyal,0.62,397.32,151.88,nudge
+16306,Loyal,0.67,461.6,150.82,nudge
+14344,Champions,0.83,874.97,150.21,reminder
+15456,Loyal,0.71,523.6,150.16,nudge
+18025,Loyal,0.57,348.18,150.02,nudge
+15232,New,0.81,800.05,150.02,reminder
+15108,Loyal,0.84,927.7,150.02,reminder
+14283,Lost,0.26,202.12,149.3,urgent retention
+13768,Lost,0.22,190.04,149.06,urgent retention
+14556,Lost,0.31,216.96,148.99,urgent retention
+12770,Loyal,0.88,1194.3,148.32,reminder
+16158,Lost,0.03,152.41,148.16,win-back
+14169,Lost,0.42,256.16,148.15,urgent retention
+15590,Loyal,0.67,442.83,147.95,nudge
+17084,Loyal,0.94,2309.66,147.53,reminder
+17912,Loyal,0.16,175.27,147.43,win-back
+14815,New,0.91,1582.95,147.02,reminder
+14331,New,0.77,627.16,147.02,nudge
+17337,Loyal,0.87,1120.14,146.99,reminder
+16070,New,0.92,1732.71,146.69,reminder
+16307,Lost,0.61,378.98,146.5,nudge
+16603,New,0.85,970.24,146.06,reminder
+13836,Lost,0.45,266.33,145.97,urgent retention
+13970,Lost,0.59,354.5,145.89,nudge
+15309,Lost,0.18,178.15,145.77,win-back
+17459,New,0.89,1336.51,145.33,reminder
+13855,Lost,0.54,313.91,145.2,nudge
+13467,New,0.93,2179.55,145.12,reminder
+15230,New,0.56,327.57,144.59,nudge
+15715,Lost,0.26,194.54,144.38,urgent retention
+16772,Lost,0.79,700.55,144.17,nudge
+13731,New,0.68,454.22,144.03,nudge
+12725,Loyal,0.76,597.5,143.97,nudge
+13810,Loyal,0.91,1682.6,143.58,reminder
+18202,Loyal,0.83,822.02,143.55,reminder
+12862,Lost,0.61,364.01,143.4,nudge
+15350,Lost,0.45,261.65,143.26,urgent retention
+14867,Champions,0.8,725.62,142.97,reminder
+13644,Loyal,0.97,4527.11,142.87,reminder
+12378,Loyal,0.92,1763.68,142.47,reminder
+14267,Loyal,0.84,886.28,141.75,reminder
+14554,Loyal,0.97,4634.96,141.56,reminder
+15077,Lost,0.77,607.63,141.5,nudge
+12560,Loyal,0.94,2412.77,141.46,reminder
+13016,Loyal,0.88,1175.2,141.44,reminder
+17834,Lost,0.5,283.62,141.01,nudge
+13288,Lost,0.43,245.14,140.91,urgent retention
+13447,Loyal,0.94,2245.27,140.29,reminder
+12559,Lost,0.51,286.95,140.28,nudge
+15430,Lost,0.55,313.23,139.56,nudge
+12985,Loyal,0.94,2471.76,139.45,reminder
+17409,Champions,0.93,1959.08,139.37,reminder
+13517,Loyal,0.94,2156.2,139.17,reminder
+14002,New,0.78,621.41,138.89,nudge
+13493,New,0.56,317.94,138.6,nudge
+13135,Loyal,0.89,1256.57,138.36,reminder
+16590,Lost,0.45,249.13,137.86,urgent retention
+12722,Loyal,0.87,1081.32,137.27,reminder
+13162,Champions,0.94,2269.93,136.86,reminder
+15334,New,0.63,371.1,136.32,nudge
+13239,Loyal,0.76,575.92,136.27,nudge
+17635,Lost,0.65,389.83,135.82,nudge
+12630,New,0.94,2096.12,135.79,reminder
+13696,Lost,0.75,551.94,135.63,nudge
+14461,Champions,0.92,1766.62,135.55,reminder
+18204,Loyal,0.93,1869.03,135.51,reminder
+16860,Lost,0.69,440.55,135.17,nudge
+14121,Loyal,0.98,5571.94,134.6,reminder
+15993,Loyal,0.98,5565.07,134.32,reminder
+16079,Loyal,0.95,2749.07,134.22,reminder
+15666,Lost,0.43,234.0,133.99,urgent retention
+14932,Lost,0.5,269.1,133.58,nudge
+15259,Lost,0.58,317.27,133.41,nudge
+17137,Loyal,0.55,297.29,133.11,nudge
+16946,Loyal,0.61,339.28,132.44,nudge
+13344,Loyal,0.92,1659.35,131.62,reminder
+18008,Champions,0.97,5150.87,130.97,reminder
+13649,Loyal,0.74,504.79,130.61,nudge
+16376,New,0.93,1963.12,130.45,reminder
+15330,New,0.91,1453.75,130.42,reminder
+15617,Lost,0.56,299.06,130.37,nudge
+15960,Lost,0.21,165.75,130.17,urgent retention
+13082,Champions,0.93,1855.25,130.0,reminder
+15205,New,0.86,941.28,129.91,reminder
+17918,Lost,0.1,143.64,129.64,win-back
+13501,Loyal,0.86,911.87,129.35,reminder
+13361,Lost,0.7,430.21,129.32,nudge
+16130,Lost,0.56,292.88,128.95,nudge
+13563,New,0.87,1016.34,128.88,reminder
+17461,Loyal,0.91,1496.17,128.56,reminder
+15829,New,0.85,831.53,127.8,reminder
+15821,New,0.89,1160.95,127.76,reminder
+13486,Loyal,0.9,1325.17,127.55,reminder
+14407,Loyal,0.91,1389.79,127.37,reminder
+17704,New,0.81,677.78,127.15,reminder
+17223,Lost,0.54,272.32,126.4,nudge
+12950,Loyal,0.97,3747.43,126.35,reminder
+17131,Loyal,0.97,5008.45,126.28,reminder
+17277,New,0.79,605.46,126.13,nudge
+16797,Loyal,0.71,437.27,125.58,nudge
+13933,New,0.83,752.76,125.46,reminder
+14625,Champions,0.89,1121.08,125.42,reminder
+13365,Loyal,0.93,1825.21,125.23,reminder
+13925,Loyal,0.85,842.14,125.19,reminder
+13186,Loyal,0.94,2201.28,125.02,reminder
+12643,Champions,0.94,2196.69,124.95,reminder
+15654,New,0.93,1875.81,124.91,reminder
+17724,Loyal,0.91,1320.32,124.9,reminder
+16155,Lost,0.53,265.18,124.64,nudge
+16844,Lost,0.36,193.17,124.4,urgent retention
+14105,Loyal,0.91,1447.75,124.39,reminder
+15221,Loyal,0.75,488.96,124.05,nudge
+14459,Loyal,0.92,1500.86,123.79,reminder
+12939,Champions,0.98,6642.9,123.69,reminder
+13360,Lost,0.68,382.76,123.54,nudge
+17500,Loyal,0.95,2313.93,123.47,reminder
+16625,Loyal,0.78,556.44,123.42,nudge
+16661,Lost,0.38,199.81,123.21,urgent retention
+13357,Loyal,0.89,1110.7,123.09,reminder
+16230,New,0.73,450.87,122.54,nudge
+15887,Lost,0.64,338.68,122.53,nudge
+15104,New,0.81,628.59,122.33,reminder
+15801,Loyal,0.93,1749.73,122.09,reminder
+17681,Lost,0.13,139.85,121.95,win-back
+12960,Lost,0.67,366.02,121.92,nudge
+17456,Lost,0.69,391.51,121.8,nudge
+14228,Lost,0.51,249.87,121.78,nudge
+14136,Loyal,0.69,389.02,121.2,nudge
+12625,Loyal,0.91,1420.82,120.85,reminder
+15824,Lost,0.61,306.47,120.6,nudge
+17387,New,0.92,1518.51,120.46,reminder
+17845,Lost,0.36,189.38,120.42,urgent retention
+13805,New,0.91,1311.64,120.39,reminder
+13922,Lost,0.63,323.93,120.26,nudge
+16020,Loyal,0.93,1730.39,120.16,reminder
+15422,Loyal,0.73,441.12,120.05,nudge
+16862,Lost,0.31,172.9,120.04,urgent retention
+18248,New,0.85,770.39,119.23,reminder
+15102,Lost,0.36,185.91,119.13,urgent retention
+15146,Loyal,0.86,826.12,119.07,reminder
+16333,Champions,0.99,15769.27,118.43,reminder
+14558,Lost,0.23,153.74,118.25,urgent retention
+15009,Loyal,0.95,2560.84,118.17,reminder
+17874,Loyal,0.75,472.4,118.13,nudge
+12632,Lost,0.47,222.22,118.02,urgent retention
+13759,New,0.91,1340.8,116.98,reminder
+17719,Champions,0.97,3852.19,116.82,reminder
+14646,Champions,1.0,129544.15,116.8,reminder
+13108,Lost,0.63,314.87,116.63,nudge
+14182,Lost,0.43,202.67,116.18,urgent retention
+13471,Loyal,0.98,5087.07,116.17,reminder
+17150,Loyal,0.66,339.02,116.04,nudge
+16675,Lost,0.5,233.1,116.02,nudge
+17890,Lost,0.61,297.51,115.99,nudge
+15103,New,0.92,1430.17,115.76,reminder
+13212,Loyal,0.93,1584.64,115.74,reminder
+17566,New,0.93,1768.53,115.72,reminder
+12689,Loyal,0.93,1642.12,115.41,reminder
+16801,Loyal,0.8,564.64,115.26,nudge
+12572,New,0.94,1823.33,115.23,reminder
+12788,Lost,0.14,133.4,114.62,win-back
+16244,Loyal,0.85,749.09,114.53,reminder
+14114,Loyal,0.72,411.93,114.37,nudge
+15881,Loyal,0.48,220.32,114.18,urgent retention
+17144,New,0.94,2001.96,114.16,reminder
+14430,Lost,0.6,288.34,114.15,nudge
+16980,Loyal,0.81,608.36,114.1,reminder
+14019,Loyal,0.94,1855.14,114.0,reminder
+13595,Lost,0.49,222.23,113.8,urgent retention
+12444,Loyal,0.97,4372.16,113.76,reminder
+14629,New,0.94,1902.1,113.7,reminder
+14564,Lost,0.82,627.26,113.57,reminder
+12502,Loyal,0.94,1774.25,113.16,reminder
+18087,Champions,0.97,3573.61,113.13,reminder
+15258,New,0.78,525.52,113.09,nudge
+14935,Loyal,0.87,842.52,113.06,reminder
+17425,New,0.93,1543.65,113.0,reminder
+14260,Lost,0.59,275.26,112.8,nudge
+17380,Lost,0.49,220.61,112.47,urgent retention
+12905,Lost,0.59,271.5,112.42,nudge
+15279,Loyal,0.73,421.53,112.19,nudge
+14138,New,0.94,1963.96,112.19,reminder
+16231,Lost,0.66,329.36,112.08,nudge
+13350,New,0.93,1648.46,112.03,reminder
+15281,Champions,0.97,3564.69,111.79,reminder
+13811,New,0.72,397.97,111.76,nudge
+16699,Loyal,0.54,240.24,111.64,nudge
+17638,Lost,0.48,213.81,111.54,urgent retention
+13945,Lost,0.66,326.32,111.43,nudge
+18183,New,0.72,401.08,111.41,nudge
+15973,Lost,0.45,201.59,111.23,urgent retention
+14994,Lost,0.57,256.26,111.17,nudge
+16329,Lost,0.73,412.85,111.1,nudge
+14140,New,0.94,1870.77,111.02,reminder
+12999,New,0.67,340.51,110.95,nudge
+16629,New,0.86,778.95,110.77,reminder
+12369,Lost,0.74,431.42,110.73,nudge
+17507,New,0.69,358.64,110.73,nudge
+13368,Loyal,0.74,426.61,110.55,nudge
+14779,New,0.49,218.78,110.5,urgent retention
+14850,Loyal,0.79,515.42,110.17,nudge
+17127,Lost,0.62,287.58,110.16,nudge
+14600,Lost,0.73,402.87,110.11,nudge
+16075,Lost,0.53,235.88,110.08,nudge
+16550,Champions,0.95,2124.69,110.07,reminder
+13485,Loyal,0.85,734.47,109.5,reminder
+17209,Lost,0.26,148.12,109.35,urgent retention
+18167,Loyal,0.95,2362.46,109.32,reminder
+13819,Loyal,0.83,652.43,109.17,reminder
+14418,Loyal,0.97,3282.56,109.12,reminder
+15260,Champions,0.95,2166.51,108.9,reminder
+16360,Loyal,0.98,6810.79,108.7,reminder
+15349,New,0.76,453.99,108.66,nudge
+17265,New,0.81,559.18,108.62,reminder
+14973,Loyal,0.9,1069.09,108.46,reminder
+14352,Loyal,0.85,723.26,107.89,reminder
+15492,New,0.92,1340.9,107.76,reminder
+17239,Loyal,0.74,408.5,107.74,nudge
+17597,Loyal,0.9,1075.18,107.73,reminder
+12533,Lost,0.57,249.45,107.7,nudge
+15523,Champions,0.97,4250.77,107.69,reminder
+17968,Lost,0.49,211.04,107.66,urgent retention
+14442,Loyal,0.92,1398.23,107.65,reminder
+13028,New,0.92,1341.35,107.61,reminder
+17447,New,0.9,1101.11,107.04,reminder
+13295,Loyal,0.68,337.17,106.89,nudge
+13124,Loyal,0.95,2206.3,106.8,reminder
+16972,Lost,0.65,300.59,106.46,nudge
+13019,Loyal,0.65,302.82,106.43,nudge
+14437,Lost,0.54,233.67,106.35,nudge
+14780,New,0.88,910.28,106.33,reminder
+16379,Loyal,0.98,4334.86,106.18,reminder
+14151,Lost,0.38,170.4,106.14,urgent retention
+14817,Loyal,0.9,1032.98,105.99,reminder
+14246,Loyal,0.9,1101.03,105.82,reminder
+17020,Lost,0.6,265.04,105.74,nudge
+15707,Loyal,0.94,1864.53,105.69,reminder
+12998,Lost,0.58,251.49,105.69,nudge
+15933,Loyal,0.95,2251.84,105.43,reminder
+14045,Champions,0.96,2440.23,105.42,reminder
+12883,Loyal,0.93,1430.39,105.39,reminder
+14230,Lost,0.68,327.2,105.33,nudge
+14909,Lost,0.72,381.18,105.31,nudge
+16484,New,0.71,365.42,105.26,nudge
+13597,Lost,0.39,171.71,104.94,urgent retention
+17143,Lost,0.67,313.04,104.6,nudge
+17473,Lost,0.56,237.64,103.97,nudge
+12870,Lost,0.79,487.43,103.24,nudge
+12696,Lost,0.61,263.66,103.19,nudge
+14251,Loyal,0.98,5855.39,103.12,reminder
+13561,Loyal,0.8,508.51,103.01,nudge
+12972,Lost,0.67,308.95,102.92,nudge
+16689,New,0.83,616.63,102.77,reminder
+12811,Loyal,0.73,383.1,102.7,nudge
+14664,New,0.92,1293.69,102.62,reminder
+15644,Loyal,0.82,563.4,102.26,reminder
+17000,Lost,0.44,182.24,101.86,urgent retention
+16522,Lost,0.42,176.23,101.84,urgent retention
+16169,Loyal,0.97,3706.71,101.36,reminder
+16704,Lost,0.44,180.86,101.28,urgent retention
+18235,Loyal,0.93,1515.0,101.03,reminder
+12652,Lost,0.73,373.41,101.03,nudge
+15420,Lost,0.46,185.24,100.91,urgent retention
+14872,Lost,0.57,232.05,100.84,nudge
+15501,Lost,0.43,176.36,100.6,urgent retention
+16759,Loyal,0.94,1571.44,100.15,reminder
+12640,Loyal,0.95,2022.31,100.12,reminder
+16734,New,0.9,1038.22,99.98,reminder
+17183,Loyal,0.98,5728.61,99.77,reminder
+17590,Loyal,0.97,2984.97,99.71,reminder
+14050,New,0.92,1288.53,99.55,reminder
+16799,Lost,0.45,180.91,99.52,urgent retention
+17862,Loyal,0.76,407.89,99.46,nudge
+15723,Lost,0.67,296.72,99.36,nudge
+14048,Lost,0.71,341.99,99.35,nudge
+12678,Champions,0.99,8396.89,98.8,reminder
+18060,Lost,0.74,384.64,98.57,nudge
+15239,New,0.94,1554.16,98.35,reminder
+17466,New,0.94,1552.0,98.22,reminder
+14821,Loyal,0.71,333.01,98.15,nudge
+16060,Lost,0.51,200.76,98.08,nudge
+12952,Loyal,0.97,2811.77,97.99,reminder
+13763,Loyal,0.96,2180.01,97.94,reminder
+15346,Lost,0.61,251.21,97.87,nudge
+15777,Loyal,0.82,558.07,97.77,reminder
+16533,Loyal,0.95,2062.19,97.7,reminder
+14547,Loyal,0.99,8039.7,97.55,reminder
+14434,Loyal,0.97,2791.36,97.46,reminder
+16422,Champions,0.99,15612.83,97.34,reminder
+12627,Loyal,0.98,5336.45,97.15,reminder
+17334,Lost,0.66,286.1,96.96,nudge
+12886,Loyal,0.91,1128.99,96.91,reminder
+12926,Lost,0.75,384.67,96.91,nudge
+13797,Lost,0.71,330.49,96.86,nudge
+18074,Lost,0.74,369.42,96.68,nudge
+15315,New,0.89,870.1,96.46,reminder
+17482,Lost,0.61,245.57,96.01,nudge
+12653,Loyal,0.93,1447.59,95.88,reminder
+18265,New,0.9,928.33,95.86,reminder
+12488,Loyal,0.96,2530.81,95.57,reminder
+13685,Loyal,0.98,6342.86,95.51,reminder
+14206,Loyal,0.82,521.33,95.43,reminder
+14680,Champions,0.99,13215.84,95.17,reminder
+15011,Lost,0.48,183.26,95.17,urgent retention
+12525,Lost,0.55,210.77,95.0,nudge
+18130,Loyal,0.96,2126.34,94.99,reminder
+16421,Lost,0.54,205.35,94.92,nudge
+18205,New,0.91,1051.97,94.91,reminder
+14695,Lost,0.74,366.68,94.72,nudge
+16105,Loyal,0.87,722.97,94.67,reminder
+17281,Loyal,0.56,216.95,94.67,nudge
+13340,Champions,0.98,6174.66,94.24,reminder
+12931,Champions,0.99,17680.0,94.0,reminder
+17813,Loyal,0.97,3338.31,93.43,reminder
+13433,Lost,0.46,172.71,93.37,urgent retention
+16300,Lost,0.75,370.7,93.36,nudge
+12700,Loyal,0.98,3852.35,93.29,reminder
+16798,Lost,0.55,208.36,93.07,nudge
+14823,New,0.69,303.2,93.0,nudge
+15268,Lost,0.67,284.71,92.98,nudge
+13057,Lost,0.4,153.2,92.61,urgent retention
+17295,New,0.92,1112.23,92.2,reminder
+15648,New,0.77,400.78,91.65,nudge
+12745,Lost,0.6,230.77,91.45,nudge
+16034,Loyal,0.78,406.43,91.44,nudge
+13430,New,0.93,1325.88,91.41,reminder
+16311,New,0.93,1253.06,91.27,reminder
+12936,Loyal,0.96,2059.56,90.86,reminder
+16460,Loyal,0.94,1649.5,90.81,reminder
+18178,Champions,0.95,1681.29,90.6,reminder
+12389,Lost,0.77,400.46,90.55,nudge
+12710,Loyal,0.9,914.61,90.04,reminder
+15207,Lost,0.59,219.89,90.03,nudge
+13287,Lost,0.33,135.08,89.99,urgent retention
+14922,Lost,0.7,304.55,89.91,nudge
+13236,New,0.93,1255.57,89.89,reminder
+14660,New,0.83,522.9,89.85,reminder
+13073,Lost,0.49,175.08,89.85,urgent retention
+14369,Lost,0.31,129.88,89.76,urgent retention
+14082,Lost,0.54,192.97,89.69,nudge
+16795,Loyal,0.84,545.31,89.6,reminder
+14343,Lost,0.69,286.34,89.42,nudge
+17354,Loyal,0.93,1339.99,89.42,reminder
+14350,Loyal,0.78,403.37,89.39,nudge
+13869,Champions,0.96,2117.84,89.38,reminder
+16684,Champions,1.0,35375.56,89.28,reminder
+15353,Loyal,0.87,688.44,89.28,reminder
+17310,Lost,0.75,351.3,89.23,nudge
+13613,Lost,0.69,288.32,89.22,nudge
+14377,New,0.79,430.99,89.19,nudge
+15361,Lost,0.62,232.23,89.15,nudge
+12976,Loyal,0.9,868.6,89.12,reminder
+15274,New,0.94,1457.03,88.95,reminder
+13040,New,0.94,1376.55,88.93,reminder
+13898,Lost,0.71,305.62,88.89,nudge
+14529,New,0.91,962.6,88.87,reminder
+14431,Loyal,0.87,683.81,88.85,reminder
+13151,Loyal,0.87,699.36,88.59,reminder
+17787,Loyal,0.9,896.52,88.56,reminder
+17152,Loyal,0.89,788.19,88.52,reminder
+13413,Lost,0.04,92.11,88.51,win-back
+16120,Loyal,0.93,1280.35,88.45,reminder
+15213,Lost,0.51,180.8,88.29,nudge
+14432,Loyal,0.98,4571.95,88.2,reminder
+16652,Champions,0.98,5013.05,88.16,reminder
+12798,Loyal,0.98,3699.53,88.12,reminder
+17722,Loyal,0.95,1696.69,87.88,reminder
+17067,Lost,0.23,113.79,87.88,urgent retention
+16802,Lost,0.4,146.05,87.82,urgent retention
+15057,Loyal,0.89,793.97,87.65,reminder
+12386,Lost,0.56,200.95,87.62,nudge
+17343,Loyal,0.72,313.27,87.59,nudge
+17940,Champions,0.99,6688.27,87.52,reminder
+16449,New,0.8,440.96,87.5,reminder
+17792,Lost,0.38,141.02,87.44,urgent retention
+17528,Loyal,0.99,7198.2,87.4,reminder
+12520,Loyal,0.94,1538.08,87.2,reminder
+15079,Champions,0.9,887.9,87.14,reminder
+14172,Lost,0.14,101.55,86.9,win-back
+14067,New,0.88,714.27,86.7,reminder
+13872,Lost,0.62,224.98,86.36,nudge
+17653,Loyal,0.95,1793.22,85.94,reminder
+13908,Loyal,0.94,1523.04,85.81,reminder
+16132,Lost,0.56,193.86,85.74,nudge
+14808,Loyal,0.96,2290.48,85.71,reminder
+12456,Loyal,0.95,1840.01,85.68,reminder
+16565,Lost,0.63,230.96,85.4,nudge
+13465,Lost,0.71,290.78,85.14,nudge
+15627,Lost,0.57,198.74,85.14,nudge
+14561,Loyal,0.92,1074.89,85.04,reminder
+12610,Loyal,0.97,2477.75,85.03,reminder
+16854,Lost,0.79,402.87,85.0,nudge
+13536,Loyal,0.99,7003.59,84.92,reminder
+13596,New,0.94,1350.36,84.82,reminder
+15621,Loyal,0.96,2356.17,84.8,reminder
+12435,Champions,0.98,3457.86,84.71,reminder
+13914,New,0.93,1248.36,84.58,reminder
+12428,Champions,0.98,4472.96,84.55,reminder
+18050,Lost,0.56,191.88,84.33,nudge
+12473,Loyal,0.97,2477.43,84.3,reminder
+13221,New,0.8,431.97,84.27,reminder
+15786,Loyal,0.97,2860.96,84.12,reminder
+16671,Loyal,0.96,1888.33,84.02,reminder
+12419,Lost,0.52,173.26,83.77,nudge
+12402,Loyal,0.73,307.04,83.56,nudge
+16428,Lost,0.64,234.01,83.4,nudge
+16187,Champions,0.98,4408.26,83.37,reminder
+14563,Lost,0.58,198.0,83.36,nudge
+17683,Lost,0.69,270.54,83.19,nudge
+16889,Loyal,0.9,818.37,83.02,reminder
+16608,Lost,0.77,355.13,82.97,nudge
+12575,Lost,0.58,197.9,82.86,nudge
+12856,Loyal,0.98,4378.84,82.66,reminder
+18009,Loyal,0.86,579.73,82.65,reminder
+15331,Lost,0.64,227.0,82.64,nudge
+13442,Lost,0.21,104.11,82.57,urgent retention
+12879,New,0.93,1111.21,82.49,reminder
+15439,Lost,0.77,355.64,82.08,nudge
+12857,Loyal,0.92,987.14,82.01,reminder
+12805,Lost,0.75,334.22,81.99,nudge
+17003,Lost,0.69,262.22,81.9,nudge
+12376,Lost,0.51,168.14,81.89,nudge
+14921,Loyal,0.93,1198.21,81.6,reminder
+17692,Champions,0.92,1003.92,81.59,reminder
+16957,New,0.7,271.33,81.58,nudge
+15980,Loyal,0.96,2138.16,81.54,reminder
+17745,Lost,0.59,197.95,81.46,nudge
+18244,Lost,0.61,207.29,81.46,nudge
+13166,New,0.79,386.08,81.43,nudge
+12493,New,0.76,337.01,81.41,nudge
+14592,New,0.93,1134.48,81.29,reminder
+16164,Loyal,0.95,1631.81,81.26,reminder
+13156,Lost,0.81,429.49,81.22,reminder
+16214,Loyal,0.91,857.47,81.01,reminder
+14416,New,0.92,996.78,80.86,reminder
+17580,Loyal,0.66,234.61,80.77,nudge
+12943,Lost,0.45,147.91,80.75,urgent retention
+13123,Lost,0.54,175.3,80.59,nudge
+14359,Loyal,0.96,1794.58,80.58,reminder
+12947,Loyal,0.88,690.44,80.57,reminder
+16431,New,0.79,384.04,80.52,nudge
+13052,Loyal,0.91,872.84,80.37,reminder
+15136,Loyal,0.97,2444.67,80.22,reminder
+14988,Loyal,0.87,619.72,80.19,reminder
+12657,Loyal,0.96,2049.72,80.17,reminder
+14855,Loyal,0.96,1956.09,80.15,reminder
+12624,New,0.86,588.42,80.08,reminder
+13998,Lost,0.56,180.05,79.77,nudge
+12535,New,0.89,704.8,79.64,reminder
+17457,Champions,0.95,1449.75,79.55,reminder
+17126,Loyal,0.9,788.49,79.52,reminder
+16984,Champions,0.97,2908.94,79.44,reminder
+17808,Lost,0.04,82.72,79.4,win-back
+16378,New,0.63,214.26,79.4,nudge
+14248,Loyal,0.78,367.05,79.29,nudge
+14952,Champions,0.98,4313.24,78.75,reminder
+17086,Loyal,0.98,4168.5,78.69,reminder
+17015,Loyal,0.96,1818.73,78.53,reminder
+17630,New,0.8,397.24,78.42,reminder
+17837,Loyal,0.95,1693.46,78.37,reminder
+13822,New,0.94,1285.07,78.35,reminder
+15676,Loyal,0.96,2149.5,78.34,reminder
+15643,New,0.81,420.12,78.21,reminder
+13964,Lost,0.56,179.55,78.15,nudge
+16243,New,0.91,831.84,78.07,reminder
+14539,New,0.93,1092.88,77.95,reminder
+17342,Lost,0.75,316.17,77.92,nudge
+12758,Champions,0.97,2424.87,77.84,reminder
+13377,Lost,0.81,410.1,77.79,reminder
+15589,New,0.71,269.53,77.74,nudge
+17073,Loyal,0.97,2427.84,77.71,reminder
+17963,Lost,0.55,170.82,77.59,nudge
+16295,Loyal,0.97,2701.38,77.57,reminder
+17203,Champions,0.97,2624.3,77.4,reminder
+13066,New,0.91,876.16,77.36,reminder
+15245,Loyal,0.95,1418.12,77.29,reminder
+17691,Lost,0.63,210.27,77.25,nudge
+12889,Lost,0.42,133.3,77.14,urgent retention
+15080,Lost,0.61,199.53,77.11,nudge
+14358,Lost,0.55,171.05,76.86,nudge
+18085,Loyal,0.8,391.02,76.67,reminder
+12716,New,0.94,1325.7,76.62,reminder
+16048,Lost,0.71,266.7,76.4,nudge
+12394,New,0.92,911.19,76.29,reminder
+12424,Loyal,0.93,1098.59,76.23,reminder
+13346,Lost,0.17,91.93,76.05,win-back
+15064,Lost,0.74,294.64,75.97,nudge
+12508,New,0.91,809.02,75.96,reminder
+17478,Lost,0.79,367.97,75.92,nudge
+12802,Loyal,0.89,695.73,75.88,reminder
+16370,Loyal,0.93,1058.89,75.74,reminder
+16352,New,0.92,1005.36,75.69,reminder
+13816,New,0.92,982.18,75.52,reminder
+14803,Loyal,0.86,529.92,75.5,reminder
+16951,Loyal,0.9,760.14,75.32,reminder
+13432,Lost,0.43,131.3,75.25,urgent retention
+12744,Champions,0.98,4074.35,75.04,reminder
+13291,Champions,0.92,898.73,74.91,reminder
+16727,Loyal,0.8,366.47,74.82,nudge
+16624,New,0.9,752.97,74.75,reminder
+16696,Loyal,0.85,485.47,74.57,reminder
+16606,Lost,0.51,150.81,74.27,nudge
+13713,Lost,0.68,232.52,74.23,nudge
+12381,Loyal,0.97,2204.4,74.14,reminder
+16999,New,0.92,985.8,73.97,reminder
+12497,Loyal,0.96,1703.97,73.96,reminder
+16324,New,0.82,422.44,73.94,reminder
+16604,Lost,0.3,105.11,73.9,urgent retention
+12642,Loyal,0.95,1548.25,73.82,reminder
+17589,Champions,0.98,3903.11,73.63,reminder
+12739,Loyal,0.94,1242.09,73.47,reminder
+13374,Lost,0.52,151.94,73.42,nudge
+12517,Loyal,0.97,2180.25,73.16,reminder
+14061,Lost,0.68,227.49,73.16,nudge
+13472,Lost,0.63,195.28,73.04,nudge
+13795,Lost,0.7,240.26,72.98,nudge
+15963,New,0.92,957.21,72.87,reminder
+13507,Loyal,0.98,3128.87,72.85,reminder
+16866,New,0.69,236.13,72.61,nudge
+14918,Champions,0.96,1786.74,72.56,reminder
+12526,Loyal,0.97,2282.94,72.52,reminder
+16567,New,0.85,471.44,72.3,reminder
+17995,New,0.69,234.3,72.13,nudge
+13997,Lost,0.43,125.26,72.01,urgent retention
+17173,Loyal,0.99,5246.44,71.99,reminder
+15341,Loyal,0.93,978.59,71.94,reminder
+15433,New,0.75,286.41,71.91,nudge
+13521,Loyal,0.97,2179.18,71.71,reminder
+15372,Champions,0.96,1643.53,71.6,reminder
+14862,New,0.93,1040.13,71.43,reminder
+13020,Lost,0.58,168.55,71.38,nudge
+17853,Lost,0.82,396.9,71.27,reminder
+14383,Loyal,0.95,1400.78,71.18,reminder
+14101,Champions,0.98,2929.81,70.98,reminder
+17119,New,0.94,1207.01,70.8,reminder
+17524,Lost,0.67,212.62,70.77,nudge
+15838,Champions,1.0,18382.76,70.61,reminder
+13593,Champions,0.95,1540.03,70.59,reminder
+17285,Lost,0.37,112.6,70.47,urgent retention
+13122,New,0.9,703.32,70.22,reminder
+13248,New,0.84,450.9,70.19,reminder
+17908,Loyal,0.74,274.83,70.18,nudge
+13951,New,0.83,419.81,69.98,reminder
+14398,Lost,0.72,245.78,69.95,nudge
+16167,Lost,0.75,285.13,69.92,nudge
+14591,Loyal,0.94,1134.26,69.84,reminder
+15879,Lost,0.76,288.39,69.83,nudge
+17496,Loyal,0.81,365.44,69.82,reminder
+17453,New,0.93,989.66,69.81,reminder
+13949,Loyal,0.99,4725.53,69.76,reminder
+16702,Lost,0.75,275.22,69.51,nudge
+14372,Lost,0.73,253.63,69.47,nudge
+14234,Loyal,0.95,1533.38,69.29,reminder
+16320,Loyal,0.94,1190.13,69.23,reminder
+16138,Lost,0.75,279.9,69.21,nudge
+16924,Loyal,0.95,1469.37,69.18,reminder
+13891,Lost,0.74,270.16,69.13,nudge
+17825,Lost,0.61,177.18,69.06,nudge
+12866,Loyal,0.83,398.21,68.81,reminder
+14875,Loyal,0.94,1179.15,68.79,reminder
+14058,Lost,0.58,162.0,68.77,nudge
+18271,Lost,0.6,170.45,68.76,nudge
+12477,Champions,0.99,5925.8,68.73,reminder
+17511,Champions,1.0,41837.67,68.64,reminder
+16572,Loyal,0.9,665.25,68.61,reminder
+14212,Loyal,0.92,900.66,68.57,reminder
+15363,Lost,0.73,249.27,68.52,nudge
+15167,Loyal,0.85,442.58,68.41,reminder
+16464,Loyal,0.96,1673.63,68.22,reminder
+13809,Lost,0.75,270.4,68.21,nudge
+13175,Lost,0.65,197.47,68.15,nudge
+16811,New,0.94,1112.38,67.98,reminder
+15533,Loyal,0.96,1518.74,67.87,reminder
+13722,Champions,0.96,1594.64,67.67,reminder
+13399,Lost,0.3,97.11,67.62,urgent retention
+12651,Lost,0.53,143.76,67.43,nudge
+16827,Lost,0.44,120.3,67.41,urgent retention
+15815,Loyal,0.95,1484.21,67.36,reminder
+15665,Loyal,0.94,1149.03,67.35,reminder
+16787,Lost,0.75,266.77,67.24,nudge
+14669,Loyal,0.92,798.74,67.13,reminder
+14161,Loyal,0.91,755.42,67.03,reminder
+13333,Lost,0.76,282.49,67.0,nudge
+16250,New,0.75,267.98,66.96,nudge
+15045,New,0.85,451.21,66.52,reminder
+14414,Loyal,0.94,1168.21,66.34,reminder
+12895,New,0.91,706.18,66.29,reminder
+16658,Lost,0.61,169.54,66.24,nudge
+12874,Lost,0.77,283.56,66.24,nudge
+15326,Loyal,0.83,379.35,66.18,reminder
+15522,New,0.92,809.25,66.18,reminder
+17503,New,0.94,1136.55,66.16,reminder
+17165,Loyal,0.85,448.36,66.12,reminder
+17637,New,0.92,870.54,66.1,reminder
+17810,Lost,0.28,91.96,66.09,urgent retention
+17897,Loyal,0.9,659.05,65.98,reminder
+16521,Lost,0.8,321.98,65.9,nudge
+17780,Lost,0.29,92.72,65.89,urgent retention
+12637,Champions,0.98,2720.11,65.83,reminder
+16893,Lost,0.46,121.62,65.8,urgent retention
+16373,Lost,0.52,137.8,65.77,nudge
+16273,Lost,0.26,88.81,65.48,urgent retention
+12719,New,0.94,1090.07,65.45,reminder
+13808,Loyal,0.98,3331.48,65.34,reminder
+13626,New,0.8,332.92,65.24,reminder
+16917,Loyal,0.88,533.63,65.09,reminder
+17577,Lost,0.32,95.54,64.73,urgent retention
+13541,Lost,0.72,230.48,64.38,nudge
+13918,Loyal,0.93,877.27,64.34,reminder
+16568,Lost,0.78,291.46,64.24,nudge
+15364,New,0.9,657.93,64.22,reminder
+16643,New,0.84,397.03,64.2,reminder
+15089,Loyal,0.98,3461.04,64.15,reminder
+12571,New,0.92,785.86,64.11,reminder
+17392,Lost,0.73,238.27,64.07,nudge
